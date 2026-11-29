@@ -5,8 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="3c78f640-04e0-41ca-a710-b136ea703385" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/websocket_client.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/websocket_server.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tcp_client.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tcp_server.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
