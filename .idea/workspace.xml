@@ -5,12 +5,14 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="3c78f640-04e0-41ca-a710-b136ea703385" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/clients/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/clients/api_client.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/clients/authentication/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/clients/authentication/authentication_client.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/clients/files/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/clients/files/files_client.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/clients/users/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/clients/users/private_users_client.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/httpx_create_file.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/testdata/files/image.PNG" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/clients/api_client.py" beforeDir="false" afterPath="$PROJECT_DIR$/clients/api_client.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -61,6 +63,11 @@
     &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pathVariables&quot;
   }
 }</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Артур\PycharmProjects\autotests-api\testdata\files" />
+    </key>
+  </component>
   <component name="RunManager" selected="Python.httpx_example">
     <configuration name="async" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="autotests-api" />
@@ -162,5 +169,16 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/clients/users/private_users_client.py</url>
+          <line>11</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>
