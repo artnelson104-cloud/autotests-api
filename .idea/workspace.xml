@@ -5,9 +5,16 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="3c78f640-04e0-41ca-a710-b136ea703385" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/json_schema_example.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pydantic_json_schema_create_user.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/faker_example.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api_client_create_course.py" beforeDir="false" afterPath="$PROJECT_DIR$/api_client_create_course.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api_client_get_user.py" beforeDir="false" afterPath="$PROJECT_DIR$/api_client_get_user.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/httpx_create_file.py" beforeDir="false" afterPath="$PROJECT_DIR$/httpx_create_file.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/httpx_create_user.py" beforeDir="false" afterPath="$PROJECT_DIR$/httpx_create_user.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/httpx_delete_user.py" beforeDir="false" afterPath="$PROJECT_DIR$/httpx_delete_user.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/httpx_get_user.py" beforeDir="false" afterPath="$PROJECT_DIR$/httpx_get_user.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pydantic_json_schema_create_user.py" beforeDir="false" afterPath="$PROJECT_DIR$/pydantic_json_schema_create_user.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tools/fakers.py" beforeDir="false" afterPath="$PROJECT_DIR$/tools/fakers.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -41,6 +48,7 @@
     &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
     &quot;Python.async.executor&quot;: &quot;Run&quot;,
     &quot;Python.courses_client.executor&quot;: &quot;Run&quot;,
+    &quot;Python.faker_example.executor&quot;: &quot;Run&quot;,
     &quot;Python.httpx_example.executor&quot;: &quot;Run&quot;,
     &quot;Python.json_python.executor&quot;: &quot;Run&quot;,
     &quot;Python.private_http_builder.executor&quot;: &quot;Run&quot;,
@@ -71,8 +79,8 @@
       <recent name="C:\Users\Артур\PycharmProjects\autotests-api\clients\authentication" />
     </key>
   </component>
-  <component name="RunManager" selected="Python.pydantic_json_schema_create_user">
-    <configuration name="courses_client" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="Python.faker_example">
+    <configuration name="faker_example" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="autotests-api" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -81,13 +89,13 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/clients/courses" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="DEBUG_JUST_MY_CODE" value="false" />
       <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/clients/courses/courses_client.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/faker_example.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -223,11 +231,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.faker_example" />
         <item itemvalue="Python.pydantic_json_schema_create_user" />
         <item itemvalue="Python.pydantic_basics" />
         <item itemvalue="Python.pydantic_example" />
         <item itemvalue="Python.private_http_builder" />
-        <item itemvalue="Python.courses_client" />
       </list>
     </recent_temporary>
   </component>
