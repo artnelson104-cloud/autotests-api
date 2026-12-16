@@ -24,3 +24,10 @@ class CreateFileResponseSchema(BaseModel):
     Описание структуры запроса на создание файла.
     """
     file: FileSchema
+
+
+class GetFileResponseSchema(BaseModel):
+    """
+    Описание структуры ответа получения файла.
+    """
+    file: FileSchema
