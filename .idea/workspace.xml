@@ -5,11 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="3c78f640-04e0-41ca-a710-b136ea703385" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/clients/event_hooks.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tools/http/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tools/http/curl.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/clients/public_http_builder.py" beforeDir="false" afterPath="$PROJECT_DIR$/clients/public_http_builder.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
