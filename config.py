@@ -41,3 +41,10 @@ class Settings(BaseSettings):
 # Теперь вызываем метод initialize
 settings = Settings.initialize()
 
+class Settings(BaseSettings):
+    model_config = SettingsConfigDict(
+        extra='allow',  # Разрешаем дополнительные переменные
+        env_file=".env",
+        env_file_encoding="utf-8",
+        env_nested_delimiter=".",
+    )
